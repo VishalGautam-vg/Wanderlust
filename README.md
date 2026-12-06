@@ -48,7 +48,15 @@ MajorProject/
 └── .gitignore
 ```
 
+
 ## Installation and Setup
+
+### Prerequisites
+
+- Node.js
+- MongoDB Atlas account
+- Cloudinary account
+- Mapbox access token
 
 ### 1. Clone the repository
 
@@ -56,7 +64,7 @@ MajorProject/
 git clone https://github.com/VishalGautam-vg/Wanderlust.git
 ```
 
-### 2. Navigate to the project folder
+### 2. Navigate to the project
 
 ```bash
 cd Wanderlust
@@ -70,38 +78,35 @@ npm install
 
 ### 4. Configure environment variables
 
-Create a `.env` file in the root directory and add your credentials:
+Create a `.env` file in the root directory:
 
 ```env
 ATLASDB_URL=your_mongodb_connection_string
-SESSION_SECRET=your_session_secret
+SECRET=your_session_secret
 
-CLOUD_NAME=your_cloudinary_cloud_name
+CLOUD_NAME=your_cloudinary_name
 CLOUD_API_KEY=your_cloudinary_api_key
 CLOUD_API_SECRET=your_cloudinary_api_secret
 
 MAP_TOKEN=your_mapbox_access_token
 ```
 
-Replace the placeholder values with your own credentials.
+Replace the placeholder values with your credentials.
 
-### 5. Run the application
+**Important:** Never upload your `.env` file or expose your API credentials on GitHub.
+
+### 5. Start the application
 
 ```bash
 node app.js
 ```
 
-If you have configured a development script with Nodemon, you can also run:
-
-```bash
-npm run dev
-```
-
-Open your browser and visit:
+Open your browser:
 
 ```text
 http://localhost:5000
 ```
+
 
 ## Learning Outcomes
 
